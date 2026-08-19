@@ -1,5 +1,7 @@
 # Situational Awareness 中文翻译
 
+> **Moved**: 本仓库内容已合并至 [alloevil/situational-awareness](https://github.com/alloevil/situational-awareness) 的 [`zh-CN/`](https://github.com/alloevil/situational-awareness/tree/main/zh-CN) 目录，本仓库已归档，后续更新请前往新仓库。
+
 > 原文：[Situational Awareness — The Decade Ahead](https://situational-awareness.ai/) by Leopold Aschenbrenner
 
 ## 关于
